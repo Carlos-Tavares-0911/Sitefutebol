@@ -1,0 +1,104 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(90deg, #002776, #009739);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.clubes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* Estilo geral dos blocos dos clubes */
+.clube {
+  border-radius: 12px;
+  text-align: center;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.clube:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.clube a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: white;
+  padding: 1.5rem 1rem;
+}
+
+.clube img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 0.8rem;
+}
+
+.clube span {
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+/* --- Cores personalizadas de cada clube --- */
+.sao-paulo { background: linear-gradient(135deg, #000, #ff0000); }
+.santos { background: linear-gradient(135deg, #000, #ffffff); color: #000; }
+.flamengo { background: linear-gradient(135deg, #000, #c00000); }
+.corinthians { background: linear-gradient(135deg, #000, #ffffff); color: #000; }
+.gremio { background: linear-gradient(135deg, #00a0df, #000); }
+.internacional { background: linear-gradient(135deg, #d00000, #ff3b3b); }
+.palmeiras { background: linear-gradient(135deg, #005e20, #00a859); }
+.cruzeiro { background: linear-gradient(135deg, #0033a0, #0066cc); }
+.botafogo { background: linear-gradient(135deg, #000, #444); }
+.vasco { background: linear-gradient(135deg, #000, #ffffff); color: #000; }
+.atletico { background: linear-gradient(135deg, #000, #bbbbbb); }
+.fluminense { background: linear-gradient(135deg, #7f1734, #006437); }
+
+footer {
+  text-align: center;
+  background-color: #111;
+  color: white;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
